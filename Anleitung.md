@@ -1,5 +1,5 @@
 # Vorbereiten eines ESP32 / ESP8266 Mikrocontrollers
-**(ESP32 - Heltec LoRa Wifi v2) für die Anwendung als CO2 Ampel**
+**(ESP32 - Heltec LoRa WiFi v2) für die Anwendung als CO2 Ampel**
 
 ## Inhalte
 
@@ -15,20 +15,20 @@ Die Arduino IDE ist eine Software für die Programmierung von Mikrocontrollern. 
 Die Software kann hier heruntergeladen werden: [Arduino IDE](https://www.arduino.cc/en/software)
 
 ## Boardmanager hinzufügen
-Die IDE kennt in der Grundinstallation nicht alle Mikrocontroller. Deshalb wird der HelTec ESP32 Mikrocontroller als zusätzliches Gerät/Board über die Arduino Boardverwaltung. Unter Datei -> Voreinstellungen sollten folgende Boardpackete hinzugefügt werden:
+Die IDE kennt in der Grundinstallation nicht alle Mikrocontroller. Deshalb wird der HelTec ESP32 Mikrocontroller als zusätzliches Gerät/Board über die Arduino Boardverwaltung hinzugefügt. Unter Datei -> Voreinstellungen sollten folgende Boardpakete hinzugefügt werden:
 
 `http://arduino.esp8266.com/stable/package_esp8266com_index.json
 https://dl.espressif.com/dl/package_esp32_index.json
 https://resource.heltec.cn/download/package_heltec_esp32_index.json`
 (Eine Zeile pro Eintrag)
 
-Danach sollte es unter "Werkzeuge -> Board" der Name des in diesem Projekt verwendeten Mikrocontrollers "WiFi LoRa32(V2)" zu finden sein. Wird dieses Board ausgewählt sollte in den Boardeinstellungen der Punkt: "LoRaWAN Region: "REGION_EU868" zu finden sein. Wenn nicht, dann ist nicht das, welches in diesem Projekt verwendet wird.
+Danach sollte unter "Werkzeuge -> Board" der Name des in diesem Projekt verwendeten Mikrocontrollers "WiFi LoRa32(V2)" zu finden sein. Wird dieses Board ausgewählt, sollte in den Boardeinstellungen der Punkt "LoRaWAN Region: "REGION_EU868" zu finden sein. Wenn nicht, dann ist es nicht das Board, welches in diesem Projekt verwendet wird.
 
 ![Board Arduino IDE 1.8.13](https://github.com/pan0ne/CO2-Ampel/blob/main/CO2%20Ampel%20Boardverwaltung.png)
 
 ## Libraries nachinstallieren
 
-Für die CO2 Ampel müssen noch folgende Libraries dazu installiert werden, damit sich der Sketch compilieren lässt.
+Für die CO2 Ampel müssen noch folgende Libraries dazu installiert werden, damit sich der Sketch kompilieren lässt.
 Dazu wird die Bibliotheksverwaltung unter "Sketch -> Bibliothek einbinden -> Bibliothek verwalten" geöffnet. Danach können die einzelnen Libraries über folgende Begriffe gesucht werden:
 
 * "TTN_ESP32" https://github.com/rgot-org/TheThingsNetwork_esp32
@@ -38,7 +38,7 @@ Dazu wird die Bibliotheksverwaltung unter "Sketch -> Bibliothek einbinden -> Bib
 * "Adafruit_BME680" und "Adafruit_Sensors"
 * "ESP SoftwareSerial" https://github.com/plerup/espsoftwareserial/
 
-Nach der Installtion der Libraries werden das Sketch "_CO2-Ample.ino_" und die C Datei "_images.h_" heruntergeladen und in einem eigenen Verzeichnis gespeichert. In der Arduino IDE wird das Script nun über "Datei -> öffnen" geladen. Die Arduinosoftware fragt beim ersten Start, ob ein separater Ordner im Sketchbook, das Verzeichnis aller Programmierscripte, angelegt werden soll. Ja, soll!
+Nach der Installation der Libraries werden das Sketch "_CO2-Ample.ino_" und die C Datei "_images.h_" heruntergeladen und in einem eigenen Verzeichnis gespeichert. In der Arduino IDE wird das Sketch nun über "Datei -> öffnen" geladen. Die Arduinosoftware fragt beim ersten Start, ob ein separater Ordner im Sketchbook, das Verzeichnis aller Programmierscripte, angelegt werden soll. Ja, soll!
 
 Weiterführende Infos zum Installieren von Bibliotheken: [Make Anleitung: Arduino Bibliotheken / Libraries](https://www.heise.de/make/artikel/Arduino-Bibliotheken-einbinden-und-verwalten-3643786.html)
 
