@@ -40,6 +40,8 @@ Dazu wird die Bibliotheksverwaltung unter "Sketch -> Bibliothek einbinden -> Bib
 
 Nach der Installtion der Libraries werden das Sketch "_CO2-Ample.ino_" und die C Datei "_images.h_" heruntergeladen und in einem eigenen Verzeichnis gespeichert. In der Arduino IDE wird das Script nun über "Datei -> öffnen" geladen. Die Arduinosoftware fragt beim ersten Start, ob ein separater Ordner im Sketchbook, das Verzeichnis aller Programmierscripte, angelegt werden soll. Ja, soll!
 
+Weiterführende Infos zum Installieren von Bibliotheken: [Make Anleitung: Arduino Bibliotheken / Libraries](https://www.heise.de/make/artikel/Arduino-Bibliotheken-einbinden-und-verwalten-3643786.html)
+
 ## Der Code
 
 
