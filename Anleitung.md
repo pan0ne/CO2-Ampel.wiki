@@ -38,9 +38,10 @@ Dazu wird die Bibliotheksverwaltung unter "Sketch -> Bibliothek einbinden -> Bib
 * "Adafruit_BME680" und "Adafruit_Sensors"
 * "ESP SoftwareSerial" https://github.com/plerup/espsoftwareserial/
 
-Nach der Installtion der Libraries werden das Sketch CO2-Ample.ino und die C Datei images.h heruntergalden und in einem Verzeichnis gespeichert. In der Arduino IDE wird das Script nun geöffnet. Die Arduinosoftware fragt jetzt, ob ein separater Ordner im Sketchbook, das Verzeichnis aller Programmierscripte, angelegt werden soll. Ja, soll!
+Nach der Installtion der Libraries werden das Sketch "_CO2-Ample.ino_" und die C Datei "_images.h_" heruntergeladen und in einem eigenen Verzeichnis gespeichert. In der Arduino IDE wird das Script nun über "Datei -> öffnen" geladen. Die Arduinosoftware fragt beim ersten Start, ob ein separater Ordner im Sketchbook, das Verzeichnis aller Programmierscripte, angelegt werden soll. Ja, soll!
 
 ## Der Code
+
 
 
 
