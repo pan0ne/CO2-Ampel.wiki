@@ -26,6 +26,22 @@ Danach sollte es unter "Werkzeuge -> Board" der Name des in diesem Projekt verwe
 
 ![Board Arduino IDE 1.8.13](https://github.com/pan0ne/CO2-Ampel/blob/main/CO2%20Ampel%20Boardverwaltung.png)
 
+## Libraries nachinstallieren
+
+Für die CO2 Ampel müssen noch folgende Libraries dazu installiert werden, damit sich der Sketch compilieren lässt.
+Dazu wird die Bibliotheksverwaltung unter "Sketch -> Bibliothek einbinden -> Bibliothek verwalten" geöffnet. Danach können die einzelnen Libraries über folgende Begriffe gesucht werden:
+
+* "TTN_ESP32" https://github.com/rgot-org/TheThingsNetwork_esp32
+* "Adfruit NeoPixel" https://github.com/adafruit/Adafruit_NeoPixel
+* "HelTec" https://github.com/HelTecAutomation/Heltec_ESP32
+* "MHZ19" https://github.com/tobiasschuerg/MH-Z-CO2-Sensors
+* "Adafruit_BME680" und "Adafruit_Sensors"
+* "ESP SoftwareSerial" https://github.com/plerup/espsoftwareserial/
+
+Nach der Installtion der Libraries werden das Sketch CO2-Ample.ino und die C Datei images.h heruntergalden und in einem Verzeichnis gespeichert. In der Arduino IDE wird das Script nun geöffnet. Die Arduinosoftware fragt jetzt, ob ein separater Ordner im Sketchbook, das Verzeichnis aller Programmierscripte, angelegt werden soll. Ja, soll!
+
+## Der Code
+
 
 
 
