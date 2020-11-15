@@ -9,4 +9,24 @@
 4. Der Code
 5. ESP32 Mikrocontroller flashen
 
+## Arduino IDE installieren
+
+Die Arduino IDE ist eine Software für die Programmierung von Mikrocontrollern. Für die C02 Ampel wurde die Version 1.8.13 verwendet.
+Die Software kann hier heruntergeladen werden: [Arduino IDE](https://www.arduino.cc/en/software)
+
+## Boardmanager hinzufügen
+Die IDE kennt in der Grundinstallation nicht alle Mikrocontroller. Deshalb wird der HelTec ESP32 Mikrocontroller als zusätzliches Gerät/Board über die Arduino Boardverwaltung. Unter Datei -> Voreinstellungen sollten folgende Boardpackete hinzugefügt werden:
+
+`http://arduino.esp8266.com/stable/package_esp8266com_index.json
+https://dl.espressif.com/dl/package_esp32_index.json
+https://resource.heltec.cn/download/package_heltec_esp32_index.json`
+(Eine Zeile pro Eintrag)
+
+Danach sollte es unter "Werkzeuge -> Board" der Name des in diesem Projekt verwendeten Mikrocontrollers "WiFi LoRa32(V2)" zu finden sein. Wird dieses Board ausgewählt sollte in den Boardeinstellungen der Punkt: "LoRaWAN Region: "REGION_EU868" zu finden sein. Wenn nicht, dann ist nicht das, welches in diesem Projekt verwendet wird.
+
+
+
+
+
+
 
