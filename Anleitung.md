@@ -24,6 +24,8 @@ https://resource.heltec.cn/download/package_heltec_esp32_index.json`
 
 Danach sollte es unter "Werkzeuge -> Board" der Name des in diesem Projekt verwendeten Mikrocontrollers "WiFi LoRa32(V2)" zu finden sein. Wird dieses Board ausgewählt sollte in den Boardeinstellungen der Punkt: "LoRaWAN Region: "REGION_EU868" zu finden sein. Wenn nicht, dann ist nicht das, welches in diesem Projekt verwendet wird.
 
+![Board Arduino IDE 1.8.13](https://github.com/pan0ne/CO2-Ampel/blob/main/CO2%20Ampel%20Boardverwaltung.png)
+
 
 
 
