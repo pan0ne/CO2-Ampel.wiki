@@ -1,4 +1,5 @@
-# Anleitung zum Vorbereiten des Mikrocontrollers
+# Vorbereiten eines Mikrocontrollers
+**für die Anwendung als CO2 Ampel**
 
 ## Inhalte
 
