@@ -1,5 +1,5 @@
 # Vorbereiten eines Mikrocontrollers
-**für die Anwendung als CO2 Ampel**
+**(ESP32 - Heltec LoRa Wifi v2) für die Anwendung als CO2 Ampel**
 
 ## Inhalte
 
