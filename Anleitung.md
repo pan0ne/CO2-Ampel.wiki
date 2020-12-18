@@ -44,6 +44,8 @@ Weiterführende Infos zum Installieren von Bibliotheken: [Make Anleitung: Arduin
 
 ## Der Code
 
+PNG Converter für OLED icons : http://www.majer.ch/lcd/adf_bitmap.php
+
 
 
 
