@@ -1,7 +1,7 @@
 # Vorbereiten eines ESP32 / ESP8266 Mikrocontrollers
 **(ESP32 - Heltec LoRa WiFi v2) für die Anwendung als CO2 Ampel**
 
-## Inhalte
+## Part 1 (Vorbereitung)
 
 1. Arduino IDE installieren
 2. Boardmanager hinzufügen
@@ -47,9 +47,47 @@ Weiterführende Infos zum Installieren von Bibliotheken: [Make Anleitung: Arduin
 PNG Converter für OLED icons : http://www.majer.ch/lcd/adf_bitmap.php
 
 
+## Part 2 (Verkabelung und Test)
 
+**Wiring/Verkabelung:**
 
+| BME680 | Heltec | ESP8266|
+| ------ | ------ |-------|
+| 3,3V | 3,3V | 3,3V |
+| GND | GND | GND |
+| SDA | 22 | D2 |
+| SCL | 21 | D1 |
 
+| MH-Z19B | Heltec | ESP8266
+| ------ | ------ |-------|
+| 5V | 5V | Vin
+| GND | GND | GND|
+| TX | RX PIN | RX Pin
+| RX | TX PIN | TX Pin
+
+| Neopixel WS2812 | Heltec | ESP8266
+| ------ | ------ |------ |
+| GND | GND | GND |
+| Din | 25 | D8 |
+| 3,3V | 3,3V | 3,3V|
+
+**Kabelfarben:**
+
+- 5V / GND = rot/schwarz
+- 3.3V / GND = weiß/schwarz
+- i2c sda = blau
+- i2c sck = grün
+- Seriell RX Sensor zu TX PIN MCU = orange
+- Seriell TX Sensor zu RX PIN MCU = gelb
+- Neopixel = lila
+
+**Fritzing für ESP32 (Heltec Wifi LoRa v2)**
+
+![CO2-Ampel_Schema](images/CO2Ampel_WiringDiagram.png)
+
+**Fritzing für ESP8266 (Amica NodeMCU v2)**
+
+![CO2-Ampel_ESP8266_Schema](images/Schema_ESP8266.jpeg)
 
 
 
