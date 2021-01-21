@@ -1,4 +1,4 @@
-# Bauanleitung einer CO2 Ampel
+# Bauanleitung DIY CO2 Ampel
 
 Diese Anleitung zum Nachbau der CO2 Ampel wird gerade in einzelne Teilabschnitte aufgeteilt und inhaltlich aufgebaut.
 
