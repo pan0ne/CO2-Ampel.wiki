@@ -1,3 +1,3 @@
 
 ***
-CO2 Ampel Bausatz 2020
+DIY CO2-Ampel Bausatz (ESP8266 / MH-Z19b / BME680)
